@@ -4,7 +4,7 @@ A tiny sandbox repo for practicing the GitHub pull request workflow: branch, com
 
 ## What this is
 
-This repo contains a couple of small scripts. It's here so you can safely practice openning a pull request without worrying about breaking anything real.
+This repo contains a couple of small scripts. It's here so you can safely practice opening a pull request without worrying about breaking anything real.
 
 ## Contents
 
